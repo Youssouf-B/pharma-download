@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pharma-DAY — Téléchargements &amp; Informations</title>
+  <style>
+    :root {
+      --bg: #f4f7f9;
+      --card: #ffffff;
+      --primary: #0f766e;
+      --primary-dark: #115e59;
+      --accent: #0284c7;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 24px 16px 48px;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: #ffffff;
+      padding: 36px 28px;
+      border-radius: 18px;
+      margin-bottom: 24px;
+      box-shadow: 0 10px 25px rgba(15, 118, 110, 0.16);
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.2);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .hero h1 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+      opacity: 0.96;
+      max-width: 680px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+    }
+
+    .card h2 {
+      font-size: 1.25rem;
+      margin-bottom: 10px;
+      color: var(--primary-dark);
+    }
+
+    .card p.desc {
+      color: var(--muted);
+      margin-bottom: 18px;
+      font-size: 0.96rem;
+    }
+
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 12px 18px;
+      border-radius: 10px;
+      transition: transform 0.15s ease, background-color 0.15s ease;
+      font-size: 0.95rem;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+    }
+
+    .btn-secondary {
+      background: #e0f2fe;
+      color: #0369a1;
+    }
+
+    .btn-secondary:hover {
+      background: #bae6fd;
+    }
+
+    .btn-dark {
+      background: #0f172a;
+      color: #ffffff;
+    }
+
+    .btn-dark:hover {
+      background: #1e293b;
+    }
+
+    .contact-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-top: 8px;
+    }
+
+    .contact-item {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      font-size: 0.95rem;
+    }
+
+    .contact-item strong {
+      display: block;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .contact-item a {
+      color: var(--primary-dark);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .note {
+      margin-top: 12px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <span class="badge">Plateforme Santé &amp; Pharmacie</span>
+      <h1>Pharma-DAY</h1>
+      <p>
+        Pharma-DAY facilite la gestion quotidienne des pharmacies au comptoir,
+        le suivi des commandes et la mise en relation avec les patients et la
+        livraison, avec une synchronisation centralisée fiable et rapide.
+      </p>
+    </header>
+
+    <section class="card">
+      <h2>Version PC — Comptoir Pharmacie</h2>
+      <p class="desc">
+        Téléchargez l'archive ZIP de la version PC dédiée au comptoir ou ouvrez
+        directement l'interface en ligne.
+      </p>
+      <div class="btn-group">
+        <a class="btn btn-primary" href="./pharma-comptoir-pc.zip" download>
+          Télécharger la version PC (.ZIP)
+        </a>
+        <a class="btn btn-secondary" href="https://youssouf-b.github.io/pharma-comptoir/" target="_blank" rel="noopener">
+          Ouvrir la version web Comptoir
+        </a>
+      </div>
+      <p class="note">
+        Fichier attendu dans le dépôt : <code>pharma-comptoir-pc.zip</code>.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Applications Téléphone</h2>
+      <p class="desc">
+        Retrouvez l'accès mobile sur Google Play Store et Apple App Store.
+      </p>
+      <div class="btn-group">
+        <a class="btn btn-dark" href="https://youssouf-b.github.io/pharma-client/" target="_blank" rel="noopener">
+          Google Play Store
+        </a>
+        <a class="btn btn-dark" href="https://youssouf-b.github.io/pharma-client/" target="_blank" rel="noopener">
+          App Store
+        </a>
+      </div>
+      <p class="note">
+        Redirection temporaire vers l'espace Client en attendant la publication officielle sur les stores.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Contact — Pharma-DAY</h2>
+      <ul class="contact-list">
+        <li class="contact-item">
+          <strong>Téléphone</strong>
+          <a href="tel:0166539335">0166539335</a>
+        </li>
+        <li class="contact-item">
+          <strong>E-mail</strong>
+          <a href="mailto:daguiaryoussouf2@gmail.com">daguiaryoussouf2@gmail.com</a>
+        </li>
+      </ul>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Pharma-DAY — Tous droits réservés.
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
